@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quy Nhon Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body onload="addTabFocus()">
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <header>
+        <h1>Quy Nhon Interactive Photo Gallery</h1>
+        <p>Explore coastal and architectural scenes using mouse or keyboard.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Top Places</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" class="grid">
+        <section>
+            <h2>Gallery Overview</h2>
+            <p>Hover over or focus on a thumbnail image below to preview it here.</p>
+            <div id="image">Hover over an image below to display here.</div>
+        </section>
+
+        <section>
+            <h2>Gallery Views</h2>
+            <div class="flex">
+                <img src="https://picsum.photos/id/1015/400/250"
+                    alt="Rocky cliffs and winding coastal water scenery along a blue sea bay" width="400"
+                    onmouseover="upDate(this)" onmouseleave="unDo()"
+                    onfocus="upDate(this)" onblur="unDo()">
+                <img src="https://picsum.photos/id/1040/400/250"
+                    alt="Scenic coastal landscape with clear water and natural shoreline" width="400"
+                    onmouseover="upDate(this)" onmouseleave="unDo()"
+                    onfocus="upDate(this)" onblur="unDo()">
+                <img src="https://picsum.photos/id/1067/400/250"
+                    alt="Historic stone architectural structure surrounded by greenery" width="400"
+                    onmouseover="upDate(this)" onmouseleave="unDo()"
+                    onfocus="upDate(this)" onblur="unDo()">
+                <img src="https://picsum.photos/id/1016/400/250"
+                    alt="Deep canyon and winding river valley under soft daylight" width="400"
+                    onmouseover="upDate(this)" onmouseleave="unDo()"
+                    onfocus="upDate(this)" onblur="unDo()">
+                <img src="https://picsum.photos/id/1039/400/250"
+                    alt="Lush green forest trail leading toward misty mountains" width="400"
+                    onmouseover="upDate(this)" onmouseleave="unDo()"
+                    onfocus="upDate(this)" onblur="unDo()">
+                <img src="https://picsum.photos/id/1050/400/250"
+                    alt="Dramatic ocean waves crashing against dark coastal rocks" width="400"
+                    onmouseover="upDate(this)" onmouseleave="unDo()"
+                    onfocus="upDate(this)" onblur="unDo()">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created for the HTML5 Final Project.</p>
+    </footer>
+</body>
+
+</html>
